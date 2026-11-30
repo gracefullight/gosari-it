@@ -313,7 +313,11 @@ function shellSearchRoots(
   const cleaned = command
     .replace(DISCARD_REDIRECTION, "$1")
     // `$HOME` is the one expansion agents routinely use for external paths.
-    .replace(/\$\{?HOME\}?(?=\/|\s|$)/g, homedir());
+    // Forward slashes on win32: a backslash would trip the escape check below.
+    .replace(
+      /\$\{?HOME\}?(?=\/|\s|$)/g,
+      process.platform === "win32" ? homedir().replace(/\\/g, "/") : homedir(),
+    );
   // Do not guess expansions, other redirections or subshells.
   if (/[$`<>\\()]/.test(cleaned)) return null;
   const roots: string[] = [];
@@ -375,11 +379,11 @@ function replacementFor(
   }
   switch (kind) {
     case "grep":
-      return "`mcp__serena__search_for_pattern` (or `find_symbol` / `get_symbols_overview` for symbols)";
+      return "`serena_repl` with `s.fs.search_for_pattern` or `s.lsp.find_symbol`";
     case "glob":
-      return "`mcp__serena__find_file`";
+      return "`serena_repl` with `s.fs.find_file`";
     case "shell":
-      return "`mcp__serena__search_for_pattern` for content and `mcp__serena__find_file` for paths";
+      return "`serena_repl` with `s.fs.search_for_pattern` for content and `s.fs.find_file` for paths";
   }
 }
 
