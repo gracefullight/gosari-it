@@ -24,7 +24,7 @@
 필요한 것: Docker, [mise](https://mise.jdx.dev), 기관 API 키(제주데이터허브·공공데이터포털·브이월드)와 OpenAI 키.
 
 ```sh
-mise trust && mise install --locked
+mise trust && mise install
 bun install && uv sync --all-packages
 mise run init                      # apps/api/.env 를 만듭니다
 # apps/api/.env 에 키를 적습니다 (.env.example 참고)
