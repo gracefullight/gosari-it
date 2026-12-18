@@ -2,7 +2,7 @@
 # 고사리잇 앱 이미지: Node build → Python runtime (SRS 실행환경 v1.2)
 # 빌드 컨텍스트는 레포 루트. .local/비밀/개인 자료는 .dockerignore로 제외한다.
 
-FROM node:26.15.1-slim@sha256:733cc443cf6497f7bbaa3e522c0367f36a806b53713eae68cbc28bfbc5e8849b AS web-build
+FROM node:26-slim AS web-build
 WORKDIR /build
 COPY package.json bun.lock ./
 COPY apps/web/package.json apps/web/

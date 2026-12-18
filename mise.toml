@@ -38,7 +38,7 @@ EOF
 '''
 
 [tools]
-node = "26.15.1"
+node = "26"
 python = "3.14"
 bun = "latest"
 uv = "latest"
@@ -78,11 +78,11 @@ run = "node scripts/compose.mjs status"
 
 [tasks."submission:build"]
 description = "Build the submission image without replacing the local service image"
-run = "docker build --file deploy/Dockerfile --tag gosariit-app:submission ."
+run = "docker build --pull --file deploy/Dockerfile --tag gosariit-app:submission ."
 
 [tasks."submission:build:amd64"]
 description = "Build the Intel/AMD Linux submission image for the center PC"
-run = "docker build --platform linux/amd64 --file deploy/Dockerfile --tag gosariit-app:submission-amd64 ."
+run = "docker build --pull --platform linux/amd64 --file deploy/Dockerfile --tag gosariit-app:submission-amd64 ."
 
 [tasks."submission:verify"]
 description = "Start an isolated submission image with a fresh database (opt-in integration)"
