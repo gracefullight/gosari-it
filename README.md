@@ -57,4 +57,4 @@ mise run up                        # 이미지 빌드 → DB → 앱 시작
 
 ## 라이선스
 
-MIT ([LICENSE](LICENSE)). 데이터·지도·모델의 이용 조건은 위 문서를 따릅니다. 캐릭터 이미지는 전용 제작물입니다.
+MIT + NO CLAUDE License (MITNC-1.0) ([LICENSE](LICENSE)). 데이터·지도·모델의 이용 조건은 위 문서를 따릅니다. 캐릭터 이미지는 전용 제작물입니다.

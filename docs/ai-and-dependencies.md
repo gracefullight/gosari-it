@@ -88,4 +88,4 @@ PyTorch 로컬 배포물의 라이선스 표현은 `Apache-2.0 AND Apache-2.0 WI
 
 전체 API 의존성은 [API manifest](../apps/api/pyproject.toml)와 [uv.lock](../uv.lock)에 있다. Python 런타임은 3.14, DB는 PostgreSQL 18과 pgvector 확장이다. 검증 도구로 pytest·Vitest·Testing Library·Ruff·Pyrefly·Biome을 사용한다.
 
-프로젝트 소스의 MIT 라이선스는 [LICENSE](../LICENSE)에 있다. 지도 데이터의 ODbL, 기관 자료 이용 조건, 외부 서비스 약관, 라이브러리 라이선스는 서로 구분한다.
+프로젝트 소스의 MIT + NO CLAUDE License (MITNC-1.0) 라이선스는 [LICENSE](../LICENSE)에 있다. 지도 데이터의 ODbL, 기관 자료 이용 조건, 외부 서비스 약관, 라이브러리 라이선스는 서로 구분한다.
