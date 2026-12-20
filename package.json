@@ -1,6 +1,7 @@
 {
   "name": "gosari-it",
   "private": true,
+  "license": "SEE LICENSE IN LICENSE",
   "packageManager": "bun@1.4.2",
   "workspaces": ["apps/web"],
   "devDependencies": {
